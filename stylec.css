@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.mat{
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+    padding: 0.7rem;
+}
+.chill{
+    padding: 0.5rem;
+    font-weight: 800;
+    text-align: left;
+}
+.colo{
+    background-color: #c5c1c1;
+}
+td {
+    text-align: center;
+}
+.matt{
+    padding-right: 10rem;
+}
+h1{
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 1rem;
+}
+h2{
+    font-size: 1rem;
+}
+.igi{
+    color: #ff0000;
+    margin: 2rem;
+}
+.annee{
+    color: #ff0000;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+table{
+    margin: 0  0 2rem 2rem;
+}
+.lmd{
+    margin-left: 2rem;
+    margin-bottom: .5rem;
+}
